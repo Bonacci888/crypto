@@ -1,0 +1,70 @@
+==========================================================
+  LIVE-DATEN: AERO  |  2026-12-15 05:18 UTC
+==========================================================
+
+[1] KURS (Coinbase Spot)
+    Aktuell:    0.31552 USD
+    24h:        -8.32%   (24h-High 0.34573 / Low 0.31384)
+
+[2] FUNDING + OPEN INTEREST (Hyperliquid (8h-aequiv.))
+    Funding:    +0.0100%   -> neutral
+    Open Int.:  17896976.0
+
+[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
+
+[4] FEAR & GREED INDEX: 5 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+
+[5] BTC-KONTEXT
+    BTC 24h:    -5.87%  (Kurs 44,651 USD)
+    BTC Funding: +0.0045% (Hyperliquid (8h-aequiv.))  -> neutral
+    BTC-Dominanz: 53.5%  (steigend = Alts unter Druck)
+
+==========================================================
+  ENDE
+==========================================================
+
+==========================================================
+  LIVE-DATEN: XRP  |  2026-12-15 05:19 UTC
+==========================================================
+
+[1] KURS (Coinbase Spot)
+    Aktuell:    0.7415 USD
+    24h:        -5.60%   (24h-High 0.7904 / Low 0.7365)
+
+[2] FUNDING + OPEN INTEREST (Kraken Futures)
+    Funding:    -0.0000%   -> neutral
+    Open Int.:  9845403.0
+
+[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
+
+[4] FEAR & GREED INDEX: 5 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+
+[5] BTC-KONTEXT
+    BTC 24h:    -5.87%  (Kurs 44,651 USD)
+    BTC Funding: +0.0045% (Hyperliquid (8h-aequiv.))  -> neutral
+    BTC-Dominanz: 53.5%  (steigend = Alts unter Druck)
+
+==========================================================
+  ENDE
+==========================================================
+
+==========================================================
+  LIVE-DATEN: BTC  |  2026-12-15 05:19 UTC
+==========================================================
+
+[1] KURS (Coinbase Spot)
+    Aktuell:    44651 USD
+    24h:        -5.87%   (24h-High 47630.1 / Low 44444)
+
+[2] FUNDING + OPEN INTEREST (Hyperliquid (8h-aequiv.))
+    Funding:    +0.0045%   -> neutral
+    Open Int.:  45619.13754
+
+[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
+
+[4] FEAR & GREED INDEX: 5 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+
+==========================================================
+  ENDE
+==========================================================
+

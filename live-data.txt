@@ -1,68 +1,68 @@
 ==========================================================
-  LIVE-DATEN: AERO  |  2026-12-21 19:10 UTC
+  LIVE-DATEN: AERO  |  2026-12-22 01:35 UTC
 ==========================================================
 
 [1] KURS (Coinbase Spot)
-    Aktuell:    0.39003 USD
-    24h:        -7.47%   (24h-High 0.42202 / Low 0.38845)
+    Aktuell:    0.38454 USD
+    24h:        -4.70%   (24h-High 0.40497 / Low 0.38358)
 
 [2] FUNDING + OPEN INTEREST (Hyperliquid (8h-aequiv.))
     Funding:    +0.0100%   -> neutral
-    Open Int.:  19128966.0
+    Open Int.:  19023540.0
 
 [3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
 
-[4] FEAR & GREED INDEX: 14 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+[4] FEAR & GREED INDEX: 12 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
 
 [5] BTC-KONTEXT
-    BTC 24h:    -4.44%  (Kurs 44,763 USD)
-    BTC Funding: +0.0100% (Hyperliquid (8h-aequiv.))  -> neutral
-    BTC-Dominanz: 52.9%  (steigend = Alts unter Druck)
+    BTC 24h:    -2.74%  (Kurs 44,800 USD)
+    BTC Funding: +0.0087% (Hyperliquid (8h-aequiv.))  -> neutral
+    BTC-Dominanz: 53.0%  (steigend = Alts unter Druck)
 
 ==========================================================
   ENDE
 ==========================================================
 
 ==========================================================
-  LIVE-DATEN: XRP  |  2026-12-21 19:10 UTC
+  LIVE-DATEN: XRP  |  2026-12-22 01:35 UTC
 ==========================================================
 
 [1] KURS (Coinbase Spot)
-    Aktuell:    0.7506 USD
-    24h:        -4.69%   (24h-High 0.7899 / Low 0.7451)
+    Aktuell:    0.7494 USD
+    24h:        -2.73%   (24h-High 0.7725 / Low 0.7431)
 
 [2] FUNDING + OPEN INTEREST (Kraken Futures)
     Funding:    -0.0001%   -> neutral
-    Open Int.:  9289011.0
+    Open Int.:  9219881.0
 
 [3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
 
-[4] FEAR & GREED INDEX: 14 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+[4] FEAR & GREED INDEX: 12 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
 
 [5] BTC-KONTEXT
-    BTC 24h:    -4.42%  (Kurs 44,770 USD)
-    BTC Funding: +0.0100% (Hyperliquid (8h-aequiv.))  -> neutral
-    BTC-Dominanz: 52.9%  (steigend = Alts unter Druck)
+    BTC 24h:    -2.74%  (Kurs 44,800 USD)
+    BTC Funding: +0.0087% (Hyperliquid (8h-aequiv.))  -> neutral
+    BTC-Dominanz: n/a (CoinGecko nicht erreichbar)
 
 ==========================================================
   ENDE
 ==========================================================
 
 ==========================================================
-  LIVE-DATEN: BTC  |  2026-12-21 19:10 UTC
+  LIVE-DATEN: BTC  |  2026-12-22 01:35 UTC
 ==========================================================
 
 [1] KURS (Coinbase Spot)
-    Aktuell:    44770 USD
-    24h:        -4.42%   (24h-High 46925.1 / Low 44604.86)
+    Aktuell:    44800 USD
+    24h:        -2.74%   (24h-High 46186.46 / Low 44424.52)
 
 [2] FUNDING + OPEN INTEREST (Hyperliquid (8h-aequiv.))
-    Funding:    +0.0100%   -> neutral
-    Open Int.:  47638.52546
+    Funding:    +0.0087%   -> neutral
+    Open Int.:  46598.32002
 
 [3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
 
-[4] FEAR & GREED INDEX: 14 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+[4] FEAR & GREED INDEX: 12 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
 
 ==========================================================
   ENDE

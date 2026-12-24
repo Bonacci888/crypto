@@ -1,68 +1,68 @@
 ==========================================================
-  LIVE-DATEN: AERO  |  2026-12-23 23:12 UTC
+  LIVE-DATEN: AERO  |  2026-12-24 03:26 UTC
 ==========================================================
 
 [1] KURS (Coinbase Spot)
-    Aktuell:    0.37933 USD
-    24h:        -3.65%   (24h-High 0.39437 / Low 0.37057)
-
-[2] FUNDING + OPEN INTEREST (Hyperliquid (8h-aequiv.))
-    Funding:    -0.0477%   -> neutral
-    Open Int.:  16018902.0
-
-[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
-
-[4] FEAR & GREED INDEX: 10 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
-
-[5] BTC-KONTEXT
-    BTC 24h:    -2.02%  (Kurs 47,005 USD)
-    BTC Funding: +0.0100% (Hyperliquid (8h-aequiv.))  -> neutral
-    BTC-Dominanz: 53.7%  (steigend = Alts unter Druck)
-
-==========================================================
-  ENDE
-==========================================================
-
-==========================================================
-  LIVE-DATEN: XRP  |  2026-12-23 23:12 UTC
-==========================================================
-
-[1] KURS (Coinbase Spot)
-    Aktuell:    0.7721 USD
-    24h:        -0.83%   (24h-High 0.7793 / Low 0.7526)
-
-[2] FUNDING + OPEN INTEREST (Kraken Futures)
-    Funding:    +0.0018%   -> neutral
-    Open Int.:  8748891.0
-
-[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
-
-[4] FEAR & GREED INDEX: 10 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
-
-[5] BTC-KONTEXT
-    BTC 24h:    -2.01%  (Kurs 47,008 USD)
-    BTC Funding: +0.0100% (Hyperliquid (8h-aequiv.))  -> neutral
-    BTC-Dominanz: 53.7%  (steigend = Alts unter Druck)
-
-==========================================================
-  ENDE
-==========================================================
-
-==========================================================
-  LIVE-DATEN: BTC  |  2026-12-23 23:12 UTC
-==========================================================
-
-[1] KURS (Coinbase Spot)
-    Aktuell:    47008 USD
-    24h:        -2.01%   (24h-High 48085.86 / Low 46073.1)
+    Aktuell:    0.38109 USD
+    24h:        +1.22%   (24h-High 0.38447 / Low 0.37057)
 
 [2] FUNDING + OPEN INTEREST (Hyperliquid (8h-aequiv.))
     Funding:    +0.0100%   -> neutral
-    Open Int.:  48426.14868
+    Open Int.:  16088632.0
 
 [3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
 
-[4] FEAR & GREED INDEX: 10 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+[4] FEAR & GREED INDEX: 13 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+
+[5] BTC-KONTEXT
+    BTC 24h:    +0.09%  (Kurs 47,030 USD)
+    BTC Funding: +0.0100% (Hyperliquid (8h-aequiv.))  -> neutral
+    BTC-Dominanz: 53.7%  (steigend = Alts unter Druck)
+
+==========================================================
+  ENDE
+==========================================================
+
+==========================================================
+  LIVE-DATEN: XRP  |  2026-12-24 03:26 UTC
+==========================================================
+
+[1] KURS (Coinbase Spot)
+    Aktuell:    0.7754 USD
+    24h:        +1.83%   (24h-High 0.7768 / Low 0.7526)
+
+[2] FUNDING + OPEN INTEREST (Kraken Futures)
+    Funding:    +0.0015%   -> neutral
+    Open Int.:  8824504.0
+
+[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
+
+[4] FEAR & GREED INDEX: 13 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+
+[5] BTC-KONTEXT
+    BTC 24h:    +0.09%  (Kurs 47,031 USD)
+    BTC Funding: +0.0100% (Hyperliquid (8h-aequiv.))  -> neutral
+    BTC-Dominanz: 53.7%  (steigend = Alts unter Druck)
+
+==========================================================
+  ENDE
+==========================================================
+
+==========================================================
+  LIVE-DATEN: BTC  |  2026-12-24 03:26 UTC
+==========================================================
+
+[1] KURS (Coinbase Spot)
+    Aktuell:    47031 USD
+    24h:        +0.09%   (24h-High 47444.04 / Low 46073.1)
+
+[2] FUNDING + OPEN INTEREST (Hyperliquid (8h-aequiv.))
+    Funding:    +0.0100%   -> neutral
+    Open Int.:  48689.52594
+
+[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
+
+[4] FEAR & GREED INDEX: 13 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
 
 ==========================================================
   ENDE

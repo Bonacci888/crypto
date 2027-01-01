@@ -1,0 +1,70 @@
+==========================================================
+  LIVE-DATEN: AERO  |  2026-12-27 02:39 UTC
+==========================================================
+
+[1] KURS (Coinbase Spot)
+    Aktuell:    0.40609 USD
+    24h:        -2.27%   (24h-High 0.41943 / Low 0.40552)
+
+[2] FUNDING + OPEN INTEREST (Hyperliquid (8h-aequiv.))
+    Funding:    -0.0027%   -> neutral
+    Open Int.:  16166284.0
+
+[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
+
+[4] FEAR & GREED INDEX: 16 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+
+[5] BTC-KONTEXT
+    BTC 24h:    -0.74%  (Kurs 49,126 USD)
+    BTC Funding: +0.0069% (Hyperliquid (8h-aequiv.))  -> neutral
+    BTC-Dominanz: 55.3%  (steigend = Alts unter Druck)
+
+==========================================================
+  ENDE
+==========================================================
+
+==========================================================
+  LIVE-DATEN: XRP  |  2026-12-27 02:39 UTC
+==========================================================
+
+[1] KURS (Coinbase Spot)
+    Aktuell:    0.798 USD
+    24h:        -1.46%   (24h-High 0.8106 / Low 0.7973)
+
+[2] FUNDING + OPEN INTEREST (Kraken Futures)
+    Funding:    -0.0007%   -> neutral
+    Open Int.:  9489325.0
+
+[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
+
+[4] FEAR & GREED INDEX: 16 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+
+[5] BTC-KONTEXT
+    BTC 24h:    -0.74%  (Kurs 49,126 USD)
+    BTC Funding: +0.0069% (Hyperliquid (8h-aequiv.))  -> neutral
+    BTC-Dominanz: 55.3%  (steigend = Alts unter Druck)
+
+==========================================================
+  ENDE
+==========================================================
+
+==========================================================
+  LIVE-DATEN: BTC  |  2026-12-27 02:39 UTC
+==========================================================
+
+[1] KURS (Coinbase Spot)
+    Aktuell:    49126 USD
+    24h:        -0.74%   (24h-High 49701.39 / Low 48619.65)
+
+[2] FUNDING + OPEN INTEREST (Hyperliquid (8h-aequiv.))
+    Funding:    +0.0069%   -> neutral
+    Open Int.:  51082.7017
+
+[3] LONG/SHORT-RATIO: n/a (Quelle US-geblockt oder kein Perp)
+
+[4] FEAR & GREED INDEX: 16 (Extreme Fear)  -> Fear -> Chancenzone (kontraer)
+
+==========================================================
+  ENDE
+==========================================================
+
